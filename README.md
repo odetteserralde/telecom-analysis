@@ -21,7 +21,7 @@ con valores faltantes, sentinels, outliers y problemas de calidad
 
 Haz clic en el siguiente botón:
 
-[![Open In Colab]([https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/github/odetteserralde/telecom-analysis/blob/main/S7_Version_Estudiante_Project_ConnectaTel.ipynb))]([URL_DEL_NOTEBOOK_EN_GITHUB](https://github.com/odetteserralde/telecom-analysis/blob/main/S7_Version_Estudiante_Project_ConnectaTel.ipynb))
+([URL_DEL_NOTEBOOK_EN_GITHUB](https://github.com/odetteserralde/telecom-analysis/blob/main/S7_Version_Estudiante_Project_ConnectaTel.ipynb))
 
 O:
 
